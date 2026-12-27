@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#0A0F1C</color>
+    <color name="bg_surface">#121B2E</color>
+    <color name="bg_elevated">#1A2640</color>
+    <color name="stroke_subtle">#243452</color>
+
+    <color name="accent_gold">#F5B942</color>
+    <color name="accent_cyan">#22D3EE</color>
+    <color name="status_connected">#10B981</color>
+    <color name="status_connecting">#F59E0B</color>
+    <color name="status_error">#EF4444</color>
+    <color name="status_idle">#64748B</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+    <color name="ic_launcher_bg">#0C162A</color>
+</resources>
